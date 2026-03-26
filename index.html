@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9 ශ්‍රේණිය දහම් පාසල් ප්‍රශ්නෝත්තර - Daham Pasal Grade 9 Q&A</title>
+  <meta name="description" content="9 ශ්‍රේණිය දහම් පාසලට නව නිර්දේශයට අනුකූල ප්‍රශ්න සහ පිළිතුරු ඇතුළත් වෙබ් අඩවිය.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#d32f2f">
+  <link rel="apple-touch-icon" href="img/logo.png">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo-section">
+        <div class="logo-icon-container">
+          <img src="img/logo.png" alt="Daham Pasal Logo" style="width: 60px; height: 60px; border-radius: 12px; border: 3px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+        </div>
+        <div class="logo-text">
+          <h2 style="margin-bottom: 0; font-family: 'Outfit', sans-serif; color: #d32f2f; text-shadow: 1px 1px 0px #fff;">දහම් පාසල් ප්‍රශ්නය</h2>
+          <p style="font-size: 0.9rem; color: #ff6f00; font-weight: 700;">🌸 9 ශ්‍රේණිය විශේෂ කලාපය 🌸</p>
+        </div>
+      </div>
+      
+      <div class="header-actions" style="display: flex; gap: 0.5rem; align-items: center;">
+        <button class="install-btn" id="install-btn">
+          <span>📲</span> Install
+        </button>
+        <button class="teacher-mode-btn" id="teacher-toggle">
+          <span>🔓</span> ගුරු ප්‍රකාරය (Teacher Mode)
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <h1>9 ශ්‍රේණිය දහම් පාසල් ප්‍රශ්නෝත්තර</h1>
+      
+      <section class="dashboard-section">
+        <div class="lesson-grid" id="lesson-grid">
+          <!-- Lesson cards will be rendered here by JS -->
+          <div class="loading" style="text-align: center; grid-column: 1/-1;">පූරණය වෙමින් පවතී...</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 දහම් පාසල් අධ්‍යාපන සහකරු. සියලුම හිමිකම් ඇවිරිණි.</p>
+    </footer>
+  </div>
+
+  <!-- Detailed View Overlay -->
+  <div class="view-overlay" id="view-overlay">
+    <div class="view-content" id="view-content">
+      <button class="close-btn" id="close-btn">&times;</button>
+      <div id="modal-body">
+        <!-- Content will be injected here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/lessons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
